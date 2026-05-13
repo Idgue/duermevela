@@ -6,8 +6,20 @@ ANCHO, ALTO = 400, 560
 def generar_carta(datos):
     # Fondo de color segun tipo
     colores = {
-        "Criatura": (180, 60, 60),
-        "Objeto": (60, 100, 100),
+        "Actor": (180, 60, 60),
+        "Prota": (255, 140, 40),
+        "Objeto": (100, 180, 180),
+        "Tesoro": (230, 200, 20),
+        "Campo": (50, 200, 50),
+        "Sugestion": (180, 50, 255),
+        "Impacto": (50, 150, 255),
+        "Actor-pesadilla": (140, 45, 45),
+        "Prota-pesadilla": (200, 110, 35),
+        "Objeto-pesadilla": (60, 100, 100),
+        "Tesoro-pesadilla": (180, 200, 20),
+        "Campo-pesadilla": (40, 160, 40),
+        "Sugestion-pesadilla": (120, 30, 160),
+        "Impacto-pesadilla": (30, 100, 180),
     }
     color_fondo = colores.get(datos["tipo"], (80, 80, 80))
 
