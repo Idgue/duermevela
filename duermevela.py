@@ -1,7 +1,12 @@
 import csv
+import os
 from PIL import Image, ImageDraw, ImageFont
 
 ANCHO, ALTO = 400, 560
+DIR_SALIDA = "cartas_generadas"
+
+# Crear el directorio si no existe
+os.makedirs(DIR_SALIDA, exist_ok=True)
 
 def generar_carta(datos):
     # Fondo de color segun tipo
@@ -60,8 +65,9 @@ def generar_carta(datos):
 
     # Guardar
     nombre_archivo = datos["nombre"].replace(" ", "_") + ".png"
-    carta.save(nombre_archivo)
-    print(f"Carta generada: {nombre_archivo}")
+    ruta_completa = os.path.join(DIR_SALIDA, nombre_archivo)
+    carta.save(ruta_completa)
+    print(f"Carta generada: {ruta_completa}")
 
 # Leer el CSV y generar una carta por fila
 with open("cartas.csv", newline="", encoding="utf-8") as f:
