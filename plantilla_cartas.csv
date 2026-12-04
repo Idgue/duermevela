@@ -1,2 +1,15 @@
-nombre1,tipo,ataque,defensa,descripcion,imagen
-nombre2,tipo,ataque,defensa,descripcion,imagen
+nombre,tipo,ataque,defensa,descripcion,imagen
+01 El Villano,Actor,6,4,Un actor secundario que complica la trama.,villano.png
+02 El Héroe,Prota,8,6,El protagonista de la historia.,heroe.png
+03Espada Mágica,Objeto,7,2,Un arma forjada en otro mundo.,espada.png
+04 Cofre del Rey,Tesoro,0,0,Contiene riquezas inimaginables.,cofre.png
+05 Bosque Oscuro,Campo,0,5,Un lugar peligroso lleno de secretos.,bosque.png
+06 Susurro Eterno,Sugestion,4,0,Una idea que se instala en la mente.,susurro.png
+07 Rayo de Tormenta,Impacto,9,0,Un golpe devastador e inesperado.,rayo.png
+08 La Sombra,Actor-pesadilla,7,5,Una versión oscura del villano.,sombra.png
+09 El Antihéroe,Prota-pesadilla,9,7,El protagonista corrompido.,antiheroe.png
+10 Espada Maldita,Objeto-pesadilla,9,1,El arma forjada con odio.,espada_maldita.png
+11 Cofre Maldito,Tesoro-pesadilla,0,0,Solo trae desgracias a quien lo abre.,cofre_maldito.png
+12 Pantano Muerto,Campo-pesadilla,0,6,Un lugar donde nada vive.,pantano.png
+13 Susurro Oscuro,Sugestion-pesadilla,6,0,Una sugestión que corrompe el alma.,susurro_oscuro.png
+14 Tormenta Negra,Impacto-pesadilla,10,0,Un impacto que no deja rastro.,tormenta.png
